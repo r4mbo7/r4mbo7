@@ -57,11 +57,11 @@ Check out my website: [cdelaroche.fr](https://cdelaroche.fr)
 ### Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Bye bye Ubuntu](https://cdelaroche.fr/blog/bye-bye-ubuntu) - 2026-11-19
 - [I've never worked so much as since I started working faster](https://cdelaroche.fr/blog/never-worked-this-much) - 2026-11-13
 - [Code Factory — a new CI/CD enabled by agents](https://cdelaroche.fr/blog/autopilot-building-pipeline) - 2026-08-31
 - [Mon cher CAC — un site pour découvrir et comparer les valeurs du PEA](https://cdelaroche.fr/blog/monchercac-screener-pea) - 2026-08-26
 - [Élan — suivre ses habitudes, sans en oublier une](https://cdelaroche.fr/blog/elan-suivi-habitudes-sans-en-oublier-une) - 2026-07-18
-- [Wealthfolio, ses addons, et un DCA crypto qui bat le lump-sum](https://cdelaroche.fr/blog/wealthfolio-addons-investisseurs-francais) - 2026-07-05
 <!-- BLOG-POST-LIST:END -->
 
 More on [cdelaroche.fr/blog](https://cdelaroche.fr/blog)
