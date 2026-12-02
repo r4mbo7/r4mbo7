@@ -30,7 +30,7 @@ jobs:
               title = p['title']
               slug = p['slug']
               date = p['date']
-              print(f'- [{title}](https://cdelaroche.fr/blog/{slug}) - {date}')
+              print(f'- [{title}](https://cdelaroche.fr/blog/post.html?post={slug}) - {date}')
           ")
 
           # Replace content between markers in README
